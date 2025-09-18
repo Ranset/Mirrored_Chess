@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/chessboard-1.0.0.css">
+    <title>Chess Test 1</title>
+
+    <style>
+        .tableros {
+            display: flex;
+            justify-content: center;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        th, td {
+            text-align: center;
+            padding: 0px 10px;
+            /*border: 1px solid;*/
+        }
+    </style>
+</head>
+<body>
+    <div class="tableros">
+        <div id="myBoard" style="width: 400px;"></div>
+        <div id="myBoard2" style="width: 400px;"></div>
+        <div style="width: 200px;">
+            <div id="pgn"></div>
+            <div id="tablas" class="tableros">
+                <div>
+                    <table id="txtBlancas"></table>
+                </div>
+                <div>
+                    <table id="txtNegras"></table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <button id="button">Mover</button>
+
+    
+
+    <!-- <script src="./js/jquery-3.2.1.min.js"></script> -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./js/chessboard-1.0.0.js"></script>
+    <script type="module" src="./js/script.js"></script>
+</body>
+</html>
